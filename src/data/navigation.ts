@@ -6,6 +6,7 @@ export interface NavLink {
 export const navLinks: NavLink[] = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
+  { label: "AI Agents", href: "/agents" },
   { label: "Projects", href: "/projects" },
   { label: "Process", href: "/process" },
   { label: "Expertise", href: "/expertise" },
