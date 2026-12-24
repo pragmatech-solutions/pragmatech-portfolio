@@ -74,7 +74,7 @@ export default function AgentsPage() {
             <source src="/videos/agent-demo.mp4" type="video/mp4" />
           </video>
           <figcaption className="mt-3 text-center text-sm text-muted">
-            A recording of our own sales outreach run. Private details are blurred. No sound.
+            A recording of our agent at work. Private details are blurred. No sound.
           </figcaption>
         </figure>
       </Section>
