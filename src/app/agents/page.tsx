@@ -105,6 +105,30 @@ export default function AgentsPage() {
       </Section>
 
       <Section className="border-b border-border">
+        <SectionHeading
+          eyebrow="Example: call quality control"
+          title="Every returned lead checked against its call."
+          description="The QC bot finds the call recording, transcribes it and checks it against the campaign rules. Each finding points to a timestamp, so a manager can check the evidence before disputing a return."
+        />
+        <figure className="mt-10">
+          <video
+            className="w-full rounded-2xl border border-border bg-surface"
+            controls
+            playsInline
+            preload="metadata"
+            poster="/videos/qc-bot-demo-poster.jpg"
+            width={1920}
+            height={1080}
+          >
+            <source src="/videos/qc-bot-demo.mp4" type="video/mp4" />
+          </video>
+          <figcaption className="mt-3 text-center text-sm text-muted">
+            WHISPER QC, the bot we built for Mavrix Communications. Sample leads shown. With sound.
+          </figcaption>
+        </figure>
+      </Section>
+
+      <Section className="border-b border-border">
         <SectionHeading eyebrow="How it works" title="Three steps to hand work over." />
         <ol className="mt-10 grid gap-6 md:grid-cols-3">
           {steps.map((step, i) => (
