@@ -80,6 +80,31 @@ export default function AgentsPage() {
       </Section>
 
       <Section className="border-b border-border">
+        <SectionHeading
+          eyebrow="Example: customised outreach"
+          title="Cold outreach shaped around one business."
+          description="You describe what you sell and who you want to reach. The agent finds and scores leads, then drafts a message for each one. Approve them yourself, or let it send within daily limits."
+        />
+        <figure className="mt-10">
+          <video
+            className="w-full rounded-2xl border border-border bg-surface"
+            controls
+            muted
+            playsInline
+            preload="metadata"
+            poster="/videos/outreach-agent-demo-poster.jpg"
+            width={1920}
+            height={1006}
+          >
+            <source src="/videos/outreach-agent-demo.mp4" type="video/mp4" />
+          </video>
+          <figcaption className="mt-3 text-center text-sm text-muted">
+            The ClientoraHQ outreach agent at work. Shortened, with private details blurred. No sound.
+          </figcaption>
+        </figure>
+      </Section>
+
+      <Section className="border-b border-border">
         <SectionHeading eyebrow="How it works" title="Three steps to hand work over." />
         <ol className="mt-10 grid gap-6 md:grid-cols-3">
           {steps.map((step, i) => (
