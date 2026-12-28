@@ -92,11 +92,11 @@ export default function AgentsPage() {
             muted
             playsInline
             preload="metadata"
-            poster="/videos/outreach-agent-demo-poster.jpg"
+            poster="/videos/outreach-agent-demo-v2-poster.jpg"
             width={1920}
             height={1006}
           >
-            <source src="/videos/outreach-agent-demo.mp4" type="video/mp4" />
+            <source src="/videos/outreach-agent-demo-v2.mp4" type="video/mp4" />
           </video>
           <figcaption className="mt-3 text-center text-sm text-muted">
             The ClientoraHQ outreach agent at work. Shortened, with private details blurred. No sound.
